@@ -1,17 +1,33 @@
-# The-Horror-House
- A Horror Game with some sweet Ghosts and a beautiful environment. Can you dare to play?
+# The Horror House
 
- # Helpcentre
-  We cool guys are here for the rescue. In order to dodge the Ghost and escape from the horror house, what you have to do is just collect the 3 keys and run towards the door. Be careful with the Ghost.
+*A horror game with some sweet ghosts and a beautiful environment. Do you dare to play?*
 
-  To play the game download this Github Repo as zip, extract then click on `Horror Home` Application.
+---
 
-  Navigate the player using the Arrow Keys (Up, Down, Left, Right)
+## About the Game
+Welcome to **The Horror House**! In this thrilling experience, you find yourself trapped in a beautiful but terrifying environment. Your objective is simple but challenging: escape the house before it's too late.
 
-  To uderstand the map, I prefer you to see the `GamePlay.mp4` first
+### Important Notes
+- **Levels:** For now, there is only **1 level** in the game. Even if you click on the next level, it will redirect you to the same level.
+- **Settings:** Currently, there is no settings tab available in the game.
 
-  For Now there is only 1 level in the game so even if you click on the next level it will redirect you to the same level
+## Objectives
+- **Collect all 3 Keys** hidden throughout the house.
+- **Dodge the Ghost** that roam the environment.
+- **Find the Exit** and run towards the door once you have all the keys.
 
-  Also, for now there is no settings tab
-  
-  To close the game press `Windows+D` then close the app from bottom taskbar.
+## 🚀 How to Play
+1. Download this GitHub repository as a `.zip` file.
+2. Extract the downloaded zip file to a folder on your computer.
+3. Open the folder and double-click on the **Horror Home** application (`Horror Home.exe`) to launch the game.
+
+## 🕹️ Controls
+- **Movement:** Navigate the player using the **Arrow Keys** (Up, Down, Left, Right).
+- **Quitting the Game:** To close the game, press **Windows + D** to minimize it to the desktop, then close the app from the bottom taskbar.
+
+## 🎥 Gameplay Preview
+*To understand the map better, I highly recommend you watch the `GamePlay.mp4` video included in the project folder before playing!*
+
+## 🆘 Help Center
+*We cool guys are here for the rescue!*
+If you're stuck: Remember, your main goal is to collect the 3 keys and run towards the door while dodging the ghost. Be careful, and good luck!
